@@ -19,7 +19,7 @@ Ik heb de websites geanalyseerd aan de hand van de volgende metrics;
 
 ### Largest Contentful Paint (LCP)
 
-Largest Contentful Paint of LCP wordt gebruikt om de preceived load speed te meten. Preceived load speed is hoe snel de pagina alle visuele content kan weergeven.
+Largest Contentful Paint of LCP wordt gebruikt om de preceived load speed te meten. Preceived load speed is hoe snel de pagina alle visuele content kan weergeven. De laadtijd van het grootste element wordt opgemeten, dit is de LCP tijd.
 
 ### Cumulative Layout Shift (CLS)
 
@@ -27,9 +27,15 @@ Met Cumulative Layout Shift of CLS kan je de visuele stabiliteit van de website 
 
 ### First Contentful Paint (FCP)
 
+First Contentful Paint wordt net als LCP gebruikt om de preceived load speed te meten. Preceived load speed is hoe snel de pagina alle visuele content kan weergeven. Bij FCP wordt alle content(svg, images, text) van de begin pagina geladen.
+
 ### Speed Index (SI)
 
+De Speed Index of SI wordt gebruikt om te meten hoelang het duurt voor de gebruiker de content te zien krijgt.
+
 ### Total Blocking Time (TBT)
+
+Wanneer de gebruiker een actie uitvoert (op een element klikt, hovert, ect) staat de website heel even stil om dit verzoek te verwerken. Total Blocking Time of TBT wordt gebruikt om de geblokkeerde tijd te meten. 
 
 ## Snelle website
 
