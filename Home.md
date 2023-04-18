@@ -1,0 +1,3 @@
+Welcome to the performance-matters-performance-audit wiki!
+
+Voor de beste test resultaten heb ik 3 websites getest om een beter idee te krijgen van wat een snelle website is en wat een trage website is. Voor de snelle website heb ik gekozen om naar google te kijken. Voor de trage website heb ik naar cryptopolis gekeken. Voor de website waarvan ik nog geen idee had heb ik naar runescape wiki gekeken.
