@@ -16,7 +16,9 @@ Hieronder heb ik gekeken naar de website van Angelfire. De laadtijden zijn rond 
 ![image](https://user-images.githubusercontent.com/112861166/232767305-a90c4c6f-6647-4f70-a002-fadec7cc91cb.png)
 
 
-## Mijn Metric bevindingen
+## Metric bevindingen Riot games
+
+![image](https://user-images.githubusercontent.com/112861166/232772754-c8800216-6af3-4673-9b0f-42cd36f80bfe.png)
 
 Nu ik een standaard heb voor wat snel is en wat langzaam voor een website, ben ik begonnen met het analyseren van de pagina aan de hand van de volgende metrics;
 
