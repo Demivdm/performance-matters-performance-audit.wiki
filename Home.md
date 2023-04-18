@@ -6,16 +6,20 @@ Voor de beste test resultaten heb ik 3 websites getest om een beter idee te krij
 
 ## Snelle website
 
-Voor de snelle website heb ik de Runescape wiki getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een snelle website. 1 seconde (of minder) laadtijd is goed voor een pagina. Zoals op de afbeelding hieronder te zien staat alles in het groen en zijn de laadtijden rond een seconde. Dit geldt voor zowel desktop als mobiel.
+Voor de snelle website heb ik de Runescape wiki getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een snelle website. 1 seconde (of minder) laadtijd is goed voor een pagina. Zoals op de afbeelding hieronder te zien staat alles in het groen en zijn de laadtijden rond een seconde.
 
 ![image](https://user-images.githubusercontent.com/112861166/232757636-decd8822-c40d-4f6b-83b6-7aa165ab6658.png)
 
 ## Trage website
 
+Hieronder heb ik gekeken naar de website van Angelfire. De laadtijden zijn rond de 4 seconden. Vergeleken met de snelle website is dit best traag.
+
+![image](https://user-images.githubusercontent.com/112861166/232767305-a90c4c6f-6647-4f70-a002-fadec7cc91cb.png)
+
 
 ## Mijn Metric bevindingen
 
-Ik heb de pagina geanalyseerd aan de hand van de volgende metrics;
+Nu ik een standaard heb voor wat snel is en wat langzaam voor een website, ben ik begonnen met het analyseren van de pagina aan de hand van de volgende metrics;
 
 * Largest Contentful Paint (LCP)
 
