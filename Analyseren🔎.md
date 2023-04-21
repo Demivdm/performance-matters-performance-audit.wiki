@@ -63,6 +63,9 @@ Wanneer de gebruiker een actie uitvoert (op een element klikt, hovert, ect) staa
 
 Het duurt op het moment 2,9 seconden om de javascript uit te voeren. Dit zou verminderd kunnen worden door kleinere payloads te gebruiker. Een JS payload is een pakket met data wat mee wordt gestuurd naar de server.
 
+_Tip van Rosa_
+
+"Een goede website heeft een laadtijd van onder de 2,5 seconden"
 
 
 
